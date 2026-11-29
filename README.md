@@ -68,9 +68,6 @@ Respect the licensing, copyright, and redistribution terms of all third-party ma
 **Soumitra Patra**  
 Security Analyst | VAPT | Web, Network & API Security
 
-- GitHub: [Add your GitHub profile URL]
-- LinkedIn: [Add your LinkedIn profile URL]
-
 ---
 
 <div align="center">
