@@ -20,8 +20,8 @@ The material focuses on enumeration, privilege analysis, security weaknesses, co
 
 | Platform | Documentation | Report |
 |---|---:|---|
-| **Windows** | 108 pages | [Read Windows Documentation](Windows/Windows-Privilege-Escalation.pdf) |
-| **Linux** | 18 pages | [Read Linux Documentation](Linux/Linux-Privilege-Escalation.pdf) |
+| **Windows** | 108 pages | [Read Windows Documentation](Windows/Windows_Privilege_Escalation.pdf) |
+| **Linux** | 18 pages | [Read Linux Documentation](Linux/Linux_Privilege_Escalation.pdf) |
 
 ## Platform Guides
 
