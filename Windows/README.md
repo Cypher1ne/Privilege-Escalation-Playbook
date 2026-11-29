@@ -1,5 +1,11 @@
 # Windows Privilege Escalation
 
+<div align="center">
+  <img src="assets/Windows Privilege Escalation Stairway.png"
+       width="100%"
+       alt="CTF Writeups - Cybersecurity Portfolio">
+</div>
+
 A practical reference covering Windows host enumeration, common privilege-escalation vectors, and supporting tools. This guide is intended for learning and authorized security assessments.
 
 ## Document
