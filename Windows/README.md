@@ -56,25 +56,6 @@ Examine GUI applications and their execution context for insecure permissions, u
 ### 12. Privilege Escalation via User Privileges
 Review assigned user rights and token privileges to identify potentially dangerous permissions and determine whether they create a viable elevation path.
 
-## Suggested assessment workflow
-
-1. Establish the host context: Windows version, build, architecture, hostname, and domain/workgroup status.
-2. Identify the current security context: user, group memberships, integrity level, and token privileges.
-3. Perform manual and automated enumeration.
-4. Map observations to the relevant techniques in this guide.
-5. Validate prerequisites and permissions before treating a lead as exploitable.
-6. Record evidence, impact, and remediation recommendations.
-
-## Reporting notes
-
-For each potential finding, document:
-
-- Host and operating-system details
-- Current user and security context
-- The affected task, startup entry, registry key, service, application, credential location, or privilege
-- The exact insecure permission or configuration
-- Validation steps and observed result
-- Impact, prerequisites, and remediation
 
 Do not include passwords, tokens, private keys, or other secrets in screenshots or published notes. Redact environment-specific information where appropriate.
 
