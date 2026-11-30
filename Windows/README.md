@@ -16,7 +16,7 @@ A practical reference covering Windows host enumeration, common privilege-escala
 | Platform | Windows |
 | Length | 108 pages |
 | Format | PDF |
-| Download | [`Windows-Privilege-Escalation.pdf`](./Windows-Privilege-Escalation.pdf) |
+| Download | [`Windows-Privilege-Escalation.pdf`](./Windows_Privilege_Escalation.pdf) |
 
 ## What this guide covers
 
