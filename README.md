@@ -7,7 +7,13 @@
 *A structured technical knowledge base exploring privilege escalation methodologies across Windows and Linux environments.*
 
 </div>
+<div align="center">
 
+<div align="center">
+  <img src="assets/Privilege Escalation Playbook.png"
+       width="100%"
+       alt="CTF Writeups - Cybersecurity Portfolio">
+</div>
 ---
 
 ## Overview
