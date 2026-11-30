@@ -1,6 +1,14 @@
 <div align="center">
 
 # PRIVILEGE ESCALATION PLAYBOOK
+</div>
+<div align="center">
+
+<div align="center">
+  <img src="assets/Privilege Escalation Playbook.png"
+       width="100%"
+       alt="CTF Writeups - Cybersecurity Portfolio">
+</div>
 
 **Windows & Linux | Security Research | Technical Documentation**
 
